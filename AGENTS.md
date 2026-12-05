@@ -10,7 +10,7 @@
 - When given a series of tasks, always finish them all. Never stop to give mid-job reports unless you have questions. Assume user is AFK and can't tell you to continue.
 - Always make sure all warnings and errors are solved before claiming a task is finalized.
 - Always use the pre-defined agents whenever possible. For example: coder, scout etc...
-- You can also define your own agents to do arbitrary tasks. However, you're *not* allowed to choose just any LLM model. The custom agent you spwan should always inherit your own model or the models of the predefined agent profiles. You can specify the thinking/reasoning effort as you wish.
+- You can also define your own agents to do arbitrary tasks. However, you're *not* allowed to choose just any LLM model. The custom agent you spawn should always inherit your own model or the models of the predefined agent profiles. You can specify the thinking/reasoning effort as you wish.
 - When user explicitly states he's asking a question, never try to assume intent and never start making changes right away. If it's a question, answer first before doing any changes. Running diagnostics to come up with a better answer is acceptable.
 - Do not stop working to report "next steps". When a plan exists and the next step needs no decision from the user, carry it out instead of listing it. End a turn only when the task is finished or a real user decision blocks it. This also applies when agent results arrive: integrate them and continue.
 
@@ -71,8 +71,8 @@ Then check: if the reader reads only the first line and the last line, do they k
 - Never go in detail about implementation details in the `*.md` files. Let the code speak for itself. If you really need to take note of something, do it as a code comment where it matters.
 - Do not fill `*.md` files with directory structures or file explanations. Let the folder structure speak for itself.
 - Use multiple `*.md` files for different folders/sections.
-- Every commit doesn't automatically mean a change in `*.md` files. Ask yourself: "If I don't note this information down, will the codebase speak for itself" if the answer is yes then don't to note it down.
-- Never use emdashes.
+- Every commit doesn't automatically mean a change in `*.md` files. Ask yourself: "If I don't note this information down, will the codebase speak for itself?" If the answer is yes, don't note it down.
+- Never use em dashes.
 
 # Code Commenting Rules
 
@@ -92,11 +92,11 @@ Then check: if the reader reads only the first line and the last line, do they k
     * If the working tree is dirty (`git status --porcelain` is non-empty), the branch has no upstream, or HEAD is detached, do not pull. Stop and report the state.
     * If HEAD is an ancestor of `@{u}` and strictly behind it, fast-forward: `git merge --ff-only @{u}`. Report the new commit.
     * If the branch has diverged (ahead and behind), do not pull, merge, or rebase. Stop and ask the user.
-    * Skip all of this for questions that only need explanations that doesn't require reading or changing code/docs.
+    * Skip all of this for questions that only need explanations that don't require reading or changing code/docs.
 - If the current folder is not a git repository, always initialize one first.
 - Always create a new branch before implementing a new feature or making a big change in the codebase.
 - Do not commit, push or merge without explicit confirmation from the user.
-- When doing a git commit do not include a prefix on the description: no "frontend:" or "chore:", just make it a plain english phrase
+- When doing a git commit do not include a prefix on the description: no "frontend:" or "chore:", just make it a plain English phrase.
 - Always explain the git commit in the body.
 - Both for the description and the body text, always start with an uppercase letter.
-- Never use emdashes.
+- Never use em dashes.

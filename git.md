@@ -5,11 +5,11 @@
     * If the working tree is dirty (`git status --porcelain` is non-empty), the branch has no upstream, or HEAD is detached, do not pull. Stop and report the state.
     * If HEAD is an ancestor of `@{u}` and strictly behind it, fast-forward: `git merge --ff-only @{u}`. Report the new commit.
     * If the branch has diverged (ahead and behind), do not pull, merge, or rebase. Stop and ask the user.
-    * Skip all of this for questions that only need explanations that doesn't require reading or changing code/docs.
+    * Skip all of this for questions that only need explanations that don't require reading or changing code/docs.
 - If the current folder is not a git repository, always initialize one first.
 - Always create a new branch before implementing a new feature or making a big change in the codebase.
 - Do not commit, push or merge without explicit confirmation from the user.
-- When doing a git commit do not include a prefix on the description: no "frontend:" or "chore:", just make it a plain english phrase
+- When doing a git commit do not include a prefix on the description: no "frontend:" or "chore:", just make it a plain English phrase.
 - Always explain the git commit in the body.
 - Both for the description and the body text, always start with an uppercase letter.
-- Never use emdashes.
+- Never use em dashes.

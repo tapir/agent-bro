@@ -6,5 +6,5 @@
 - Never go in detail about implementation details in the `*.md` files. Let the code speak for itself. If you really need to take note of something, do it as a code comment where it matters.
 - Do not fill `*.md` files with directory structures or file explanations. Let the folder structure speak for itself.
 - Use multiple `*.md` files for different folders/sections.
-- Every commit doesn't automatically mean a change in `*.md` files. Ask yourself: "If I don't note this information down, will the codebase speak for itself" if the answer is yes then don't to note it down.
-- Never use emdashes.
+- Every commit doesn't automatically mean a change in `*.md` files. Ask yourself: "If I don't note this information down, will the codebase speak for itself?" If the answer is yes, don't note it down.
+- Never use em dashes.
