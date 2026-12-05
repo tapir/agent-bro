@@ -1,4 +1,4 @@
-## Environment
+# Environment
 
 - The environment you see is an Arch Linux DistroBox container where the `$HOME` directory is mounted to the host's `$HOME` directory.
 - The host is NixOS and its configuration is in `~/Documents/nixi`.
