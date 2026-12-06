@@ -6,6 +6,7 @@ from pathlib import Path
 SOURCES = (
     "environment.md",
     "general.md",
+    "subagents.md",
     "style.md",
     "markdown.md",
     "comment.md",
